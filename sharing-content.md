@@ -1,11 +1,15 @@
 There are cases in which two or more dotfiles are very similar. For example,
 two files exporting environment variables for two projects built with the same
 technology (eg. two node.js web servers deployed on AWS). In these cases it's
-nice to share as much code as possible across thethe dotfiles, by leveraging
+nice to share as much code as possible across the dotfiles, by leveraging
 templating and merging them in the same dotfile in Dotdrop's `dotpath`. Here
-there are a few suggestions about how to achieve this.
+are a few suggestions about how to achieve this.
 
-## Brute force templating
+* [Brute force templating](brute-force-templating)
+* [Profile variables](profile-variables)
+* [Jinja macros](jinja-macros)
+
+# Brute force templating
 
 The first approach is sheer use of templating and Dotdrop
 [template variables](#template-variables). In order to do this, we need to:
@@ -55,7 +59,7 @@ export DB_HOST='super-duper.host'
 export DB_PORT='4521'
 ```
 
-## Profile variables
+# Profile variables
 
 Albeit flexible, the previous method is a bit cumbersome for some use cases.
 For example, when the dotfiles belong to different profiles, the cleanest
@@ -73,7 +77,7 @@ solution consists in using
 
 An example:
 
-Th merged dotfile (`dotpath/projects/env`)
+The merged dotfile (`dotpath/projects/env`)
 ```bash
 # .env
 
@@ -118,7 +122,7 @@ export DB_HOST='cheaper.host'
 export DB_PORT='9632'
 ```
 
-## Jinja macros
+# Jinja macros
 
 Even though it has cleaner dotfiles, the profile-variable-based procedure can't
 be used in two scenarios: when the dotfiles belong to the same profile, and
