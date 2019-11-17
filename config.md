@@ -80,8 +80,7 @@ Content Format:
   * `minversion`: (*for internal use, do not modify*) provides the minimal dotdrop version to use
   * `showdiff`: on install show a diff before asking to overwrite (see `--showdiff`) (default *false*)
   * `upignore`: list of patterns to ignore when updating, apply to all dotfiles
-    (enclose in quotes when using wildcards, see [ignore patterns](ignore-pattern)
-    and [update dotfiles](usage#update-dotfiles))
+    (enclose in quotes when using wildcards, see [ignore patterns](ignore-pattern))
   * `workdir`: path to the directory where templates are installed before being symlinked
     when using `link:link` or `link:link_children`
     (absolute path or relative to the config file location, defaults to *~/.config/dotdrop*)
@@ -105,7 +104,7 @@ Content Format:
   * `trans_write`: transformation key to apply when updating this dotfile
     (must be defined in the **trans_write** entry below, see [Use transformations](usage-transformations))
   * `upignore`: list of patterns to ignore when updating (enclose in quotes when using wildcards,
-    see [ignore patterns](ignore-pattern) and [update dotfiles](usage#update-dotfiles))
+    see [ignore patterns](ignore-pattern))
   * DEPRECATED `link_children`: replaced by `link: link_children`
   * DEPRECATED `trans`: replaced by `trans_read`
 
