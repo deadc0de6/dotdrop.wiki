@@ -10,7 +10,7 @@ files don't need to appear in the output of compare or for update
   * using `upignore` in [the config file](config)
   * using the command line switch `-i --ignore`
 
-The ignore pattern must follow Unix shell-style wildcards like for example `*/path/file`.
+The ignore pattern must follow Unix shell-style wildcards like for example `*/path/to/file`.
 Make sure to quote those when using wildcards in the config file.
 
 ```yaml
