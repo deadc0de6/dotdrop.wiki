@@ -49,7 +49,7 @@ Content Format:
     one that will be installed by dotdrop (default *true*)
   * `banner`: display the banner (default *true*)
   * `cmpignore`: list of pattern to ignore when comparing, apply to all dotfiles
-    (enclose in quotes when using wildcards)
+    (enclose in quotes when using wildcards, see [ignore patterns](ignore-pattern))
   * `create`: create directory hierarchy when installing dotfiles if
     it doesn't exist (default *true*)
   * `default_actions`: list of action's keys to execute for all installed dotfile
@@ -79,7 +79,8 @@ Content Format:
   * `minversion`: (*for internal use, do not modify*) provides the minimal dotdrop version to use
   * `showdiff`: on install show a diff before asking to overwrite (see `--showdiff`) (default *false*)
   * `upignore`: list of patterns to ignore when updating, apply to all dotfiles
-    (enclose in quotes when using wildcards, see [update dotfiles](usage#update-dotfiles))
+    (enclose in quotes when using wildcards, see [ignore patterns](ignore-pattern)
+    and [update dotfiles](usage#update-dotfiles))
   * `workdir`: path to the directory where templates are installed before being symlinked
     when using `link:link` or `link:link_children`
     (absolute path or relative to the config file location, defaults to *~/.config/dotdrop*)
@@ -93,15 +94,17 @@ Content Format:
     see [Symlinking dotfiles](#symlinking-dotfiles))
   * `actions`: list of action keys that need to be defined in the **actions** entry below
     (see [Use actions](usage-actions))
-  * `cmpignore`: list of patterns to ignore when comparing (enclose in quotes when using wildcards)
+  * `cmpignore`: list of patterns to ignore when comparing (enclose in quotes when using wildcards,
+    see [ignore patterns](ignore-pattern))
   * `ignoreempty`: if true empty template will not be deployed (defaults to the value of `ignoreempty` above)
-  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards)
+  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards,
+    see [ignore patterns](ignore-pattern))
   * `trans_read`: transformation key to apply when installing this dotfile
     (must be defined in the **trans_read** entry below, see [Use transformations](usage-transformations))
   * `trans_write`: transformation key to apply when updating this dotfile
     (must be defined in the **trans_write** entry below, see [Use transformations](usage-transformations))
   * `upignore`: list of patterns to ignore when updating (enclose in quotes when using wildcards,
-    see [update dotfiles](usage#update-dotfiles))
+    see [ignore patterns](ignore-pattern) and [update dotfiles](usage#update-dotfiles))
   * DEPRECATED `link_children`: replaced by `link: link_children`
   * DEPRECATED `trans`: replaced by `trans_read`
 
