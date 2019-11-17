@@ -3,10 +3,10 @@ files don't need to appear in the output of compare or for update
 
 * for [install](usage#install-dotfiles)
   * using `instignore` in [the config file](config)
-* for [compare](usage#update-dotfiles)
+* for [compare](usage#compare-dotfiles)
   * using `cmpignore` in [the config file](config)
   * using the command line switch `-i --ignore`
-* for [update](usage#compare-dotfiles)
+* for [update](usage#update-dotfiles)
   * using `upignore` in [the config file](config)
   * using the command line switch `-i --ignore`
 
