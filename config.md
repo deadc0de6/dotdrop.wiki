@@ -66,6 +66,7 @@ Content Format:
   * `import_variables`: list of paths to load variables from
     (absolute path or relative to the config file location,
     see [Import variables from file](#import-variables-from-file))
+  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards)
   * `keepdot`: preserve leading dot when importing hidden file in the `dotpath` (default *false*)
   * `link_dotfile_default`: set dotfile's `link` attribute to this value when undefined.
     Possible values: *nolink*, *link*, *link_children* (default: *nolink*,
@@ -75,13 +76,13 @@ Content Format:
     see [Symlinking dotfiles](#symlinking-dotfiles))
   * `longkey`: use long keys for dotfiles when importing (default *false*,
     see [Import dotfiles](usage#import-dotfiles))
+  * `minversion`: (*for internal use, do not modify*) provides the minimal dotdrop version to use
   * `showdiff`: on install show a diff before asking to overwrite (see `--showdiff`) (default *false*)
   * `upignore`: list of patterns to ignore when updating, apply to all dotfiles
     (enclose in quotes when using wildcards, see [update dotfiles](usage#update-dotfiles))
   * `workdir`: path to the directory where templates are installed before being symlinked
     when using `link:link` or `link:link_children`
     (absolute path or relative to the config file location, defaults to *~/.config/dotdrop*)
-  * `minversion`: (*for internal use, do not modify*) provides the minimal dotdrop version to use
   * DEPRECATED `link_by_default`: when importing a dotfile set `link` to that value per default (default *false*)
 
 * **dotfiles** entry (mandatory): a list of dotfiles
@@ -94,6 +95,7 @@ Content Format:
     (see [Use actions](usage-actions))
   * `cmpignore`: list of patterns to ignore when comparing (enclose in quotes when using wildcards)
   * `ignoreempty`: if true empty template will not be deployed (defaults to the value of `ignoreempty` above)
+  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards)
   * `trans_read`: transformation key to apply when installing this dotfile
     (must be defined in the **trans_read** entry below, see [Use transformations](usage-transformations))
   * `trans_write`: transformation key to apply when updating this dotfile
@@ -113,6 +115,8 @@ Content Format:
     cmpignore:
       - "<ignore-pattern>"
     upignore:
+      - "<ignore-pattern>"
+    instignore:
       - "<ignore-pattern>"
     actions:
       - <action-key>
