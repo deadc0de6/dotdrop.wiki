@@ -40,6 +40,9 @@ Simply run
 $ dotdrop install
 ```
 
+To ignore specific pattern,
+see [the dedicated wiki page](ignore-pattern)
+
 # Compare dotfiles
 
 Compare local dotfiles with the ones stored in dotdrop:
@@ -50,16 +53,8 @@ $ dotdrop compare
 The diffing is done by `diff` in the backend, one can provide specific
 options to diff using the `-o` switch.
 
-It is possible to add patterns to ignore when using `compare` for example
-when a directory is managed by dotdrop and might contain temporary files
-that don't need to appear in the output of compare.
-Either use the command line switch `-i --ignore` or add a line in the dotfile
-directly in the `cmpignore` entry (see [Config](config)).
-The ignore pattern must follow Unix shell-style wildcards like for example `*/path/file`.
-Make sure to quote those when using wildcards in the config file.
-
-`cmpignore` (as well as `-i --ignore`) patterns can be specified
-relative to the dotfile destination (`dst`).
+To ignore specific pattern, 
+see [the dedicated wiki page](ignore-pattern)
 
 It is also possible to install all dotfiles for a specific profile
 in a temporary directory in order to manually compare them with
@@ -166,23 +161,8 @@ $ dotdrop update --key f_vimrc
 
 If not argument is provided, all dotfiles for the selected profile are updated.
 
-It is possible to ignore files to update using unix patterns by providing those
-either through the switch `-i --ignore` or as part of the dotfile under the
-key `upignore` (see [Config](config)).
-The ignore pattern must follow Unix shell-style wildcards like for example `*/path/file`.
-Make sure to quote those when using wildcards in the config file.
-```yaml
-dotfiles:
-  d_vim
-    dst: ~/.vim
-    src: vim
-    upignore:
-    - "*/undo-dir"
-    - "*/plugged"
-```
-
-`upignore` (as well as `-i --ignore`) patterns can be specified
-relative to the dotfile destination (`dst`).
+To ignore specific pattern, 
+see [the dedicated wiki page](ignore-pattern)
 
 There are two cases when updating a dotfile:
 
