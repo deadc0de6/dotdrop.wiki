@@ -1,12 +1,12 @@
 It is possible to ignore specific patterns when using dotdrop. For example for compare when temporary
 files don't need to appear in the output of compare or for update
 
-* for `install`
+* for [install](usage#install-dotfiles)
   * using `instignore` in [the config file](config)
-* for `compare`
+* for [compare](usage#update-dotfiles)
   * using `cmpignore` in [the config file](config)
   * using the command line switch `-i --ignore`
-* for `update`
+* for [update](usage#compare-dotfiles)
   * using `upignore` in [the config file](config)
   * using the command line switch `-i --ignore`
 
