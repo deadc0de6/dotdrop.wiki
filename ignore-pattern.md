@@ -1,5 +1,5 @@
 It is possible to ignore specific patterns when using dotdrop. For example for compare when temporary
-files don't need to appear in the output of compare or for update
+files don't need to appear in the output of compare.
 
 * for [install](usage#install-dotfiles)
   * using `instignore` in [the config file](config)
