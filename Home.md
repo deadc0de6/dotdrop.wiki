@@ -27,5 +27,6 @@ For more examples of config file, [search github](https://github.com/search?q=fi
   * [Manage system/global config files](global-config-files)
   * [Handle special chars](special-chars)
   * [Share content across dotfiles](sharing-content)
+  * [Ignore patterns](ignore-pattern)
 * [Related projects](related-projects)
 * [Troubleshooting](troubleshooting)
