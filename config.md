@@ -66,7 +66,8 @@ Content Format:
   * `import_variables`: list of paths to load variables from
     (absolute path or relative to the config file location,
     see [Import variables from file](#import-variables-from-file))
-  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards)
+  * `instignore`: list of patterns to ignore when installing (enclose in quotes when using wildcards,
+    see [ignore patterns](ignore-pattern))
   * `keepdot`: preserve leading dot when importing hidden file in the `dotpath` (default *false*)
   * `link_dotfile_default`: set dotfile's `link` attribute to this value when undefined.
     Possible values: *nolink*, *link*, *link_children* (default: *nolink*,
