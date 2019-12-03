@@ -24,6 +24,8 @@ This feature can be very useful for dotfiles when you don't want the entire
 directory to be symlink but still want to keep a clean config files (with a
 limited number of entries). 
 
+*Make sure to do a backup of your dotfiles with something like `cp -r <my-important-dotfile>{,.bak}`*
+
 A good example of its use is when managing `~/.vim` with dotdrop.
 
 Here's what it looks like when using `link: link`.
