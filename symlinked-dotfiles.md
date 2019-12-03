@@ -1,11 +1,17 @@
 # Symlink dotfiles
 
-Dotdrop offers two ways to symlink dotfiles. The first simply links `dst` to
-`src`. To enable it, simply set `link: link` under the dotfile entry in the
-config file.
+Dotdrop offers two ways to symlink a dotfile through its
+config entry `link`
 
-The second symlink method allows to have every files/directories under `src`
-symlinked in `dst`. It is enabled by setting `link: link_children`.
+* setting `link: link` for a dotfile will symlink `dst` to `src`
+* setting `link: link_children` will, for every direct children of `src`, symlink `dst/<childrenX>` to `src/<childrenX>` (see [Link children](#link-children))
+
+Where `src` is considered as the file stored in your *dotpath* and
+`dst` as the file located in your `$HOME`.
+
+Note that if the dotfile is using template directives, it will be symlinked into
+`~/.config/dotdrop` instead of directly into your *dotpath* 
+(see [Templating symlinked dotfiles](#templating-symlinked-dotfiles))
 
 * [Link children](#link-children)
 * [Templating symlinked dotfiles](#templating-symlinked-dotfiles)
@@ -16,7 +22,9 @@ symlinked in `dst`. It is enabled by setting `link: link_children`.
 
 This feature can be very useful for dotfiles when you don't want the entire
 directory to be symlink but still want to keep a clean config files (with a
-limited number of entries). A good example of its use is when managing `~/.vim` with dotdrop.
+limited number of entries). 
+
+A good example of its use is when managing `~/.vim` with dotdrop.
 
 Here's what it looks like when using `link: link`.
 ```yaml
@@ -28,7 +36,7 @@ vim:
   link: link
 ```
 
-The top directory `~/.vim` is symlinked to the *dotpath* location
+The top directory `~/.vim` is symlinked to the `<dotpath>/vim` location
 ```bash
 $ readlink ~/.vim
 ~/.dotfiles/vim/
@@ -74,10 +82,11 @@ $ tree -L 1 ~/.vim
 
 For dotfiles not using any templating directives, those are directly linked
 to dotdrop's `dotpath` directory (see [Config](config)).
-When using templating directives, the dotfiles are first installed into
+
+When using templating directives however the dotfiles are first installed into
 `workdir` (defaults to *~/.config/dotdrop*, see [Config](config))
-and then symlinked there. This applies to both dotfiles with `link: link` and
-`link: link_children`.
+and then symlinked there. 
+This applies to both dotfiles with `link: link` and `link: link_children`.
 
 For example
 ```bash
