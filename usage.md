@@ -53,7 +53,7 @@ $ dotdrop compare
 The diffing is done by `diff` in the backend, one can provide specific
 options to diff using the `-o` switch.
 
-To ignore specific pattern, 
+To ignore specific pattern,
 see [the dedicated wiki page](ignore-pattern)
 
 It is also possible to install all dotfiles for a specific profile
@@ -95,7 +95,7 @@ Importing `~/.mutt/colors` and then `~/.vim/colors` will result in
 # List profiles
 
 ```bash
-$ dotdrop list
+$ dotdrop profiles
 ```
 
 Dotdrop allows to choose which profile to use
@@ -111,7 +111,7 @@ The following command lists the different dotfiles
 configured for a specific profile:
 
 ```bash
-$ dotdrop listfiles --profile=<some-profile>
+$ dotdrop files --profile=<some-profile>
 ```
 
 For example:
@@ -161,7 +161,7 @@ $ dotdrop update --key f_vimrc
 
 If not argument is provided, all dotfiles for the selected profile are updated.
 
-To ignore specific pattern, 
+To ignore specific pattern,
 see [the dedicated wiki page](ignore-pattern)
 
 There are two cases when updating a dotfile:
