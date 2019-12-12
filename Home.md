@@ -19,6 +19,8 @@ For more examples of config file, [search github](https://github.com/search?q=fi
   * [Config file format](config)
   * [Templating](templating)
 * How To
+  * [Use actions](usage-actions)
+  * [Use transformations](usage-transformations)
   * [Store sensitive dotfiles](sensitive-dotfiles)
   * [Symlink dotfiles](symlinked-dotfiles)
   * [Store compressed directories](store-compressed-directories)
