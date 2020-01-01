@@ -362,6 +362,13 @@ dynvariables:
   dvar1: "echo extdvar1"
 ```
 
+Dotdrop will fail if an imported path points to a non-existing file.
+It is possible to make non-existing paths not fatal by appending the path with `:optional`
+```yaml
+import_variables:
+- variables.d/myvars.yaml:optional
+```
+
 # Import actions from file
 
 It is possible to load actions from external files by providing their
@@ -393,6 +400,13 @@ actions:
 
 External variables will take precedence over variables defined within
 the source config file.
+
+Dotdrop will fail if an imported path points to a non-existing file.
+It is possible to make non-existing paths not fatal by appending the path with `:optional`
+```yaml
+import_actions:
+- actions.d/myactions.yaml:optional
+```
 
 # Import config files
 
@@ -464,6 +478,13 @@ In this example `config.yaml` imports `other-config.yaml`. The dotfile `f_def`
 used in the profile `my-host` is defined in `other-config.yaml`, and so is the
 profile `other-host` included from `my-haskell`. The action `show` is defined
 in `actions.yaml`, which is in turn imported by `other-config.yaml`.
+
+Dotdrop will fail if an imported path points to a non-existing file.
+It is possible to make non-existing paths not fatal by appending the path with `:optional`
+```yaml
+import_configs:
+- other-config.yaml:optional
+```
 
 # Dynamic dotfile paths
 
