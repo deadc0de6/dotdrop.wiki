@@ -357,7 +357,7 @@ config:
 `variables.d/myvars.yaml`
 ```yaml
 variables:
-  var1: "extvar1
+  var1: "extvar1"
 dynvariables:
   dvar1: "echo extdvar1"
 ```
