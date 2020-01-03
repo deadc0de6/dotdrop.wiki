@@ -1,7 +1,8 @@
 # Troubleshooting
 
 * [Debugging](#debugging)
-* [Config error with transformation list](#config-error-with-transformation-list)
+
+Or [open an issue](https://github.com/deadc0de6/dotdrop/issues)
 
 ---
 
