@@ -126,20 +126,20 @@ it does exist
 {%@@ endif @@%}
 ```
 
-* `exists_in_path(name, path=None)`: return true when executable exists in os path
+* `exists_in_path(name, path=None)`: return true when executable exists in `$PATH`
 ```
 {%@@ if exists_in_path('exa') @@%}
 alias ls='exa --git --color=always'
 {%@@ endif @@%}
 ```
 
-* `basename(path)`: return the basename of the path argument
+* `basename(path)`: return the `basename` of the path argument
 ```
 {%@@ set dotfile_filename = basename( _dotfile_abs_dst ) @@%}
 dotfile dst filename: {{@@ dotfile_filename @@}}
 ```
 
-* `dirname(path)`: return the dirname of the path argument
+* `dirname(path)`: return the `dirname` of the path argument
 ```
 {%@@ set dotfile_dirname = dirname( _dotfile_abs_dst ) @@%}
 dotfile dst dirname: {{@@ dotfile_dirname @@}}
