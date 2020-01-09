@@ -1,3 +1,9 @@
+* [Use transformations](#use-transformations)
+* [Arguments and templating](#arguments-and-templating)
+* [Examples](#examples)
+
+---
+
 # Use transformations
 
 There are two types of transformations available:
@@ -33,7 +39,7 @@ directory and uses `gpg2` to decrypt it when `install` is run.
 
 Note that transformations cannot be used if the dotfiles is to be linked (when `link: link` or `link: link_children`).
 
-## Arguments and templating
+# Arguments and templating
 
 Transformations also support additional positional arguments that must start from 2 (since `{0}` and `{1}` are added automatically). The transformations itself as well as its arguments can also be templated.
 
@@ -54,7 +60,7 @@ profiles:
 
 will result in `abc; f_abc; p1; lastarg`
 
-# more examples
+# Examples
 
 See 
 
