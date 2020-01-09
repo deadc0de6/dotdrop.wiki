@@ -20,5 +20,4 @@
   * [Handle special chars](special-chars)
   * [Share content across dotfiles](sharing-content)
   * [Ignore patterns](ignore-pattern)
-* [Related projects](related-projects)
 * [Troubleshooting](troubleshooting)
