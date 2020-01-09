@@ -53,3 +53,9 @@ profiles:
 ```
 
 will result in `abc; f_abc; p1; lastarg`
+
+# more examples
+
+See 
+
+* [Store compressed directories](store-compressed-directories)
