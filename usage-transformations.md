@@ -41,6 +41,7 @@ For example
 ```yaml
 trans_read:
   targ: echo "$(basename {0}); {{@@ _dotfile_key @@}}; {2}; {3}" > {1}
+dotfiles:
   f_abc:
     dst: /tmp/abc
     src: abc
