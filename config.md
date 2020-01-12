@@ -54,6 +54,10 @@ Content Format:
     it doesn't exist (default *true*)
   * `default_actions`: list of action's keys to execute for all installed dotfile
     (see [Use actions](usage-actions))
+  * `func_file`: list of paths to load templating functions from
+     (see [Templating available methods](templating#available-methods))
+  * `filter_file`: list of paths to load templating filters from
+    (see [Templating available filters](templating#available-filters))
   * `dotpath`: path to the directory containing the dotfiles to be managed (default `dotfiles`)
     by dotdrop (absolute path or relative to the config file location)
   * `ignoreempty`: do not deploy template if empty (default *false*)
