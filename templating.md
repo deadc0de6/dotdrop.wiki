@@ -10,6 +10,7 @@ or the below sections for more information on how to template your dotfiles.
   * [Environment variables](#environment-variables)
   * [Dotdrop header](#dotdrop-header)
 * [Available methods](#available-methods)
+* [Available filters](#available-filters)
 * [Ignore empty template](#ignore-empty-template)
 * [Include file or template in template](#include-file-or-template-in-template)
 * [Debug templates](#debug-templates)
@@ -145,8 +146,38 @@ dotfile dst filename: {{@@ dotfile_filename @@}}
 dotfile dst dirname: {{@@ dotfile_dirname @@}}
 ```
 
-If you'd like a specific function to be available, either
-[open an issue](https://github.com/deadc0de6/dotdrop/issues) or do a PR.
+Custom user-defined functions can be loaded with the help of the
+config entry `func_file`.
+
+```yaml
+config:
+  func_file:
+  - /tmp/myfuncs_file.py
+```
+
+```python
+def myfunc(arg):
+  return not arg
+```
+
+# Available filters
+
+Beside [jinja2 builtin filters](https://jinja.palletsprojects.com/en/2.10.x/templates/#builtin-filters)
+custom user-defined filter functions can be loaded using the config entry `filter_file`:
+
+```yaml
+config:
+  filter_file:
+  - /tmp/myfilter_file.py
+```
+
+```python
+def myfilter(arg1):
+  return str(int(arg1) - 10)
+```
+
+For more information on how to create filters, 
+see [jinja2 official doc](https://jinja.palletsprojects.com/en/2.10.x/api/#writing-filters).
 
 # Ignore empty template
 
