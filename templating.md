@@ -149,12 +149,15 @@ dotfile dst dirname: {{@@ dotfile_dirname @@}}
 Custom user-defined functions can be loaded with the help of the
 config entry `func_file`.
 
+Example:
+
 ```yaml
 config:
   func_file:
   - /tmp/myfuncs_file.py
 ```
 
+`/tmp/myfuncs_file.py`
 ```python
 def myfunc(arg):
   return not arg
@@ -165,12 +168,15 @@ def myfunc(arg):
 Beside [jinja2 builtin filters](https://jinja.palletsprojects.com/en/2.10.x/templates/#builtin-filters)
 custom user-defined filter functions can be loaded using the config entry `filter_file`:
 
+Example:
+
 ```yaml
 config:
   filter_file:
   - /tmp/myfilter_file.py
 ```
 
+`/tmp/myfilter_file.py`
 ```python
 def myfilter(arg1):
   return str(int(arg1) - 10)
