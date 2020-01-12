@@ -163,6 +163,13 @@ def myfunc(arg):
   return not arg
 ```
 
+dotfile content
+```
+{%@@ if myfunc(False) @@%}
+this should exist
+{%@@ endif @@%}
+```
+
 # Available filters
 
 Beside [jinja2 builtin filters](https://jinja.palletsprojects.com/en/2.10.x/templates/#builtin-filters)
@@ -180,6 +187,11 @@ config:
 ```python
 def myfilter(arg1):
   return str(int(arg1) - 10)
+```
+
+dotfile content
+```
+{{@@ "13" | myfilter() @@}}
 ```
 
 For more information on how to create filters, 
