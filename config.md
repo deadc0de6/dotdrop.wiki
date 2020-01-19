@@ -48,7 +48,7 @@ Content Format:
   * `backup`: create a backup of the dotfile in case it differs from the
     one that will be installed by dotdrop (default *true*)
   * `banner`: display the banner (default *true*)
-  * `cmpignore`: list of pattern to ignore when comparing, apply to all dotfiles
+  * `cmpignore`: list of patterns to ignore when comparing, apply to all dotfiles
     (enclose in quotes when using wildcards, see [ignore patterns](ignore-pattern))
   * `create`: create directory hierarchy when installing dotfiles if
     it doesn't exist (default *true*)
@@ -168,7 +168,7 @@ Content Format:
     - ...
 ```
 
-* **actions** entry (optional): a list of action (see [Use actions](usage-actions))
+* **actions** entry (optional): a list of actions (see [Use actions](usage-actions))
 
 ```yaml
 actions:
