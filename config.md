@@ -54,7 +54,7 @@ Content Format:
     it doesn't exist (default *true*)
   * `default_actions`: list of action's keys to execute for all installed dotfile
     (see [Use actions](usage-actions))
-  * `diff_command`: *diff* command to use with its two arguments (default `diff -r {0} {1}`)
+  * `diff_command`: the diff command to use for diffing two files (default `diff -r {0} {1}`)
   * `dotpath`: path to the directory containing the dotfiles to be managed (default `dotfiles`)
     by dotdrop (absolute path or relative to the config file location)
   * `filter_file`: list of paths to load templating filters from
