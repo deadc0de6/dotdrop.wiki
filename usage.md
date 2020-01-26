@@ -50,8 +50,8 @@ Compare local dotfiles with the ones stored in dotdrop:
 $ dotdrop compare
 ```
 
-The diffing is done by `diff` in the backend, one can provide specific
-options to diff using the `-o` switch.
+The diffing is done by `diff` in the backend, one can provide its specific
+diff command using the config option `diff_command`.
 
 To ignore specific pattern,
 see [the dedicated wiki page](ignore-pattern)
