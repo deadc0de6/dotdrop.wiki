@@ -142,7 +142,7 @@ Content Format:
   * `import`: list of paths containing dotfiles keys for this profile
     (absolute path or relative to the config file location,
     see [Import profile dotfiles from file](#import-profile-dotfiles-from-file)).
-  * `include`: include all dotfiles from another profile
+  * `include`: include all elements (dotfiles, actions, (dyn)variables, etc) from another profile
     (see [Include dotfiles from another profile](#include-dotfiles-from-another-profile))
   * `variables`: profile specific variables
     (see [Variables](#variables))
