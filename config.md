@@ -92,8 +92,12 @@ Content Format:
   * DEPRECATED `link_by_default`: when importing a dotfile set `link` to that value per default (default *false*)
 
 * **dotfiles** entry (mandatory): a list of dotfiles
-  * `dst`: where this dotfile needs to be deployed (can use `variables` and `dynvariables`, make sure to quote)
-  * `src`: dotfile path within the `dotpath` (can use `variables` and `dynvariables`, make sure to quote)
+  * `dst`: where this dotfile needs to be deployed
+    (dotfile with empty `dst` are ignored and considered installed,
+    can use `variables` and `dynvariables`, make sure to quote)
+  * `src`: dotfile path within the `dotpath`
+    (dotfile with empty `src` are ignored and considered installed,
+    can use `variables` and `dynvariables`, make sure to quote)
   * `link`: define how this dotfile is installed.
     Possible values: *nolink*, *link*, *link_children* (default: `link_dotfile_default`,
     see [Symlinking dotfiles](#symlinking-dotfiles))
