@@ -32,10 +32,11 @@ Here's what it looks like when using `link: link`.
 ```yaml
 config:
   dotpath: dotfiles
-vim:
-  dst: ~/.vim
-  src: vim
-  link: link
+dotfiles:
+  vim:
+    dst: ~/.vim
+    src: vim
+    link: link
 ```
 
 The top directory `~/.vim` is symlinked to the `<dotpath>/vim` location
@@ -56,10 +57,11 @@ files/directories and then the `link` entry is set to `link_children` in the con
 ```yaml
 config:
   dotpath: dotfiles
-vim:
-  dst: ~/.vim/
-  src: vim
-  link: link_children
+dotfiles:
+  vim:
+    dst: ~/.vim/
+    src: vim
+    link: link_children
 ```
 
 Now all children of the `vim` dotfile's directory in the *dotpath* will be symlinked under `~/.vim/`
