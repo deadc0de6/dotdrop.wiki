@@ -1,5 +1,5 @@
-It is possible to ignore specific patterns when using dotdrop. For example for compare when temporary
-files don't need to appear in the output of compare.
+It is possible to ignore specific patterns when using dotdrop. For example for `compare` when temporary
+files don't need to appear in the output.
 
 * for [install](usage#install-dotfiles)
   * using `instignore` in [the config file](config)
@@ -12,6 +12,8 @@ files don't need to appear in the output of compare.
 
 The ignore pattern must follow Unix shell-style wildcards like for example `*/path/to/file`.
 Make sure to quote those when using wildcards in the config file.
+
+Patterns used on a specific dotfile can be specified relative to the dotfile destination (`dst`).
 
 ```yaml
 config:
@@ -32,4 +34,12 @@ dotfiles:
 ...
 ```
 
-These patterns can be specified relative to the dotfile destination (`dst`).
+For example to completely ignore comparison of a specific dotfile:
+```yaml
+dotfiles:
+  d_vim
+    dst: ~/.vim
+    src: vim
+    cmpignore:
+    - "*"
+```
