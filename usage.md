@@ -92,6 +92,14 @@ Importing `~/.mutt/colors` and then `~/.vim/colors` will result in
   * `d_colors` and `d_vim_colors` in the short format
   * `d_mutt_colors` and `d_vim_colors` in the long format
 
+Dotfile can be imported as a different file with the use
+of the command line switch `--as`. It is however recommended
+to use the [[templating]] to avoid duplicates and optimize
+dotfiles management.
+```bash
+$ dotdrop import ~/.zshrc --as=~/.zshrc.test
+```
+
 # List profiles
 
 ```bash
