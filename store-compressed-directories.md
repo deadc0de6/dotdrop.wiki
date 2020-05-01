@@ -30,7 +30,7 @@ The *read* transformation `uncompress` is used to execute below command before d
 mkdir -p {1} && tar -xf {0} -C {1}
 ```
 
-And the *write* transformation `compress` is run when updating the dotfile to compress the directory with (where `{0}` is the source and `{1}` the destination)
+And the *write* transformation `compress` is run when updating the dotfile directory by compressing it (where `{0}` is the source and `{1}` the destination)
 ```
 tar -cf {1} -C {0} .
 ```
