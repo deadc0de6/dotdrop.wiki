@@ -25,12 +25,12 @@ profiles:
     - d_somedir
 ```
 
-The *read* transformation `compress` is used to execute below command before deploying the dotfile (where `{0}` is the source and `{1}` the destination)
+The *read* transformation `uncompress` is used to execute below command before deploying the dotfile (where `{0}` is the source and `{1}` the destination)
 ```
 mkdir -p {1} && tar -xf {0} -C {1}
 ```
 
-And the *write* transformation `uncompress` is run when updating the dotfile to compress the directory with (where `{0}` is the source and `{1}` the destination)
+And the *write* transformation `compress` is run when updating the dotfile to compress the directory with (where `{0}` is the source and `{1}` the destination)
 ```
 tar -cf {1} -C {0} .
 ```
