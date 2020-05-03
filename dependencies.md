@@ -1,7 +1,9 @@
-Beside the python dependencies defined in [requirements.txt](https://github.com/deadc0de6/dotdrop/blob/master/requirements.txt), dotdrop needs following tools:
+Beside the python dependencies defined in [requirements.txt](https://github.com/deadc0de6/dotdrop/blob/master/requirements.txt), dotdrop depends on following tools:
 * `file`
 * `diff`
-* `git` (for the entry point script `dotdrop.sh`)
-* `readlink`/`realpath` (for the entry point script `dotdrop.sh`)
+* `mkdir`
+* `cp`
+* `git` (for the entry point script [dotdrop.sh](https://github.com/deadc0de6/dotdrop/blob/master/dotdrop.sh))
+* `readlink`/`realpath` (for the entry point script [dotdrop.sh](https://github.com/deadc0de6/dotdrop/blob/master/dotdrop.sh))
 
-For MacOS users, make sure to install `realpath` through [homebrew](https://brew.sh/) (part of `coreutils`).
+For MacOS users, make sure to install `realpath` (part of `coreutils`) through [homebrew](https://brew.sh/).
