@@ -4,7 +4,7 @@
 
 ---
 
-**Note**: any action starting with an underscore (`_`) won't be shown in output.
+**Note**: any action with a key starting with an underscore (`_`) won't be shown in output.
 This can be useful when working with sensitive data containing passwords for example. 
 
 # Dotfile actions
