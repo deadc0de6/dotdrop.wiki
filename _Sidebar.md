@@ -11,7 +11,7 @@
 * How To
   * [Use actions](usage-actions)
   * [Use transformations](usage-transformations)
-  * [Store sensitive dotfiles](sensitive-dotfiles)
+  * [Store secrets](sensitive-dotfiles)
   * [Symlink dotfiles](symlinked-dotfiles)
   * [Store compressed directories](store-compressed-directories)
   * [Merge files when installing](merge-files-when-installing)
