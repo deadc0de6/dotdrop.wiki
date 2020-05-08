@@ -2,6 +2,7 @@
 
 * [Available solutions](#available-solutions)
 * [Store encrypted dotfiles](#store-encrypted-dotfiles)
+* [Load passphrase from file](#load-passphrase-from-file)
 
 ---
 
@@ -50,3 +51,21 @@ $ cp <encrypted-version-of-secret> dotfiles/secret
   (as shown in the example above)
 
 * commit and push the changes
+
+# Load passphrase from file
+
+Passphrase is retrieved using a script:
+```yaml
+variables:
+  gpg_password: "./get-password.sh"
+trans_read:
+  gpg: "gpg2 --batch --yes --passphrase-file <({{@@ gpg_password @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
+```
+
+Passphrase is stored in a file directly
+```yaml
+variables:
+  gpg_password_file: "/tmp/the-password"
+trans_read:
+  gpg: "gpg2 --batch --yes --passphrase-file <(cat {{@@ gpg_password_file @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
+```
