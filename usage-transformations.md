@@ -4,6 +4,9 @@
 
 ---
 
+**Note**: any transformation with a key starting with an underscore (`_`) won't be shown in output.
+This can be useful when working with sensitive data containing passwords for example. 
+
 # Use transformations
 
 There are two types of transformations available:
