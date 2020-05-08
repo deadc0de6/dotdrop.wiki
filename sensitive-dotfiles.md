@@ -19,9 +19,9 @@ dotfiles:
   f_secret:
     dst: ~/.secret
     src: secret
-    trans_read: gpg
+    trans_read: _gpg
 trans_read:
-  gpg: gpg2 -q --for-your-eyes-only --no-tty -d {0} > {1}
+  _gpg: gpg2 -q --for-your-eyes-only --no-tty -d {0} > {1}
 ```
 
 The above config allows to store the dotfile `~/.secret` encrypted in the *dotpath*
@@ -59,7 +59,7 @@ Passphrase is retrieved using a script:
 variables:
   gpg_password: "./get-password.sh"
 trans_read:
-  gpg: "gpg2 --batch --yes --passphrase-file <({{@@ gpg_password @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
+  _gpg: "gpg2 --batch --yes --passphrase-file <({{@@ gpg_password @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
 ```
 
 Passphrase is stored in a file directly
@@ -67,5 +67,5 @@ Passphrase is stored in a file directly
 variables:
   gpg_password_file: "/tmp/the-password"
 trans_read:
-  gpg: "gpg2 --batch --yes --passphrase-file <(cat {{@@ gpg_password_file @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
+  _gpg: "gpg2 --batch --yes --passphrase-file <(cat {{@@ gpg_password_file @@}}) -q --for-your-eyes-only --no-tty -d {0} > {1}"
 ```
