@@ -1,8 +1,6 @@
 # Troubleshooting
 
-* [Debugging](#debugging)
-
-Or [open an issue](https://github.com/deadc0de6/dotdrop/issues)
+enable the [debug logs](#debugging) or [open an issue](https://github.com/deadc0de6/dotdrop/issues)
 
 ---
 
