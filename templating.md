@@ -22,12 +22,14 @@ or the below sections for more information on how to template your dotfiles.
 Dotdrop uses different delimiters than
 [jinja2](http://jinja.pocoo.org/)'s defaults:
 
-* block start = `{%@@`
-* block end = `@@%}`
-* variable start = `{{@@`
-* variable end = `@@}}`
+* block/statement start = `{%@@`
+* block/statement end = `@@%}`
+* variable/expression start = `{{@@`
+* variable/expression end = `@@}}`
 * comment start = `{#@@`
 * comment end = `@@#}`
+
+More info in [jinja2 templating doc](https://jinja.palletsprojects.com/en/2.11.x/templates/?highlight=delimiter)
 
 # Template variables
 
