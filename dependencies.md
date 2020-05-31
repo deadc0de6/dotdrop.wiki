@@ -2,7 +2,6 @@ Beside the python dependencies defined in [requirements.txt](https://github.com/
 * `file`
 * `diff`
 * `mkdir`
-* `cp`
 * `git` (for the entry point script [dotdrop.sh](https://github.com/deadc0de6/dotdrop/blob/master/dotdrop.sh))
 * `readlink`/`realpath` (for the entry point script [dotdrop.sh](https://github.com/deadc0de6/dotdrop/blob/master/dotdrop.sh))
 
