@@ -67,7 +67,7 @@ filesystem. It will copy the dotfile and update the
 config file automatically.
 
 Note that dotdrop will dereference all symlinks
-when importing a file or directory.
+when importing a file or directory (see [issue #184](https://github.com/deadc0de6/dotdrop/issues/184) for more)
 
 For example to import `~/.xinitrc`
 ```bash
