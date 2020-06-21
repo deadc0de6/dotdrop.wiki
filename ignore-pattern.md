@@ -1,3 +1,10 @@
+* [ignore patterns](#ignore-patterns)
+* [examples](#examples)
+
+---
+
+# ignore patterns
+
 It is possible to ignore specific patterns when using dotdrop. For example for `compare` when temporary
 files don't need to appear in the output.
 
@@ -34,7 +41,9 @@ dotfiles:
 ...
 ```
 
-For example to completely ignore comparison of a specific dotfile:
+# examples
+
+To completely ignore comparison of a specific dotfile:
 ```yaml
 dotfiles:
   d_vim
@@ -42,4 +51,14 @@ dotfiles:
     src: vim
     cmpignore:
     - "*"
+```
+
+To ignore specific directory when updating
+```yaml
+dotfiles:
+  d_colorpicker:
+    src: config/some_directory
+    dst: ~/.config/some_directory
+    upignore:
+      - '*sub_directory_to_ignore'
 ```
