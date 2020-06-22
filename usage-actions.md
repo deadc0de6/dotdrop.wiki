@@ -1,6 +1,7 @@
 * [Dotfile actions](#dotfile-actions)
 * [Default actions](#default-actions)
 * [Profile actions](#profile-actions)
+* [Fake dotfile and actions](#fake-dotfile-and-actions)
 
 ---
 
@@ -147,3 +148,18 @@ profiles:
 Profile can be either `pre` or `post` actions. Those are executed before
 any dotfile installation (for `pre`) and after all dotfiles installation (for `post`)
 only if at least one dotfile has been installed.
+
+# Fake dotfile and actions
+
+*Fake* dotfile can be created by specifying no `dst` and no `src` (see [config format](https://github.com/deadc0de6/dotdrop/wiki/config#format)). By binding an action to such a *fake* dotfile, you make sure the action is always executed since *fake* dotfile are always considered installed.
+
+```yaml
+actions:
+  always_action: 'date > ~/.dotdrop.log'
+dotfiles:
+  fake:
+    src:
+    dst:
+    actions:
+    - always_action
+```
