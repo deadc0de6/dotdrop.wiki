@@ -4,13 +4,18 @@
 
 ---
 
-**Note**: any action with a key starting with an underscore (`_`) won't be shown in output.
+**Note**: any action with a key starting with an underscore (`_`) won't be shown in output. 
 This can be useful when working with sensitive data containing passwords for example. 
 
 # Dotfile actions
 
 It is sometimes useful to execute some kind of action
-when deploying a dotfile. For example let's consider
+when deploying a dotfile. 
+
+Note that dotfile actions are only
+executed when the dotfile is installed.
+
+For example let's consider
 [Vundle](https://github.com/VundleVim/Vundle.vim) is used
 to manage vim's plugins, the following action could
 be set to update and install the plugins when `vimrc` is
