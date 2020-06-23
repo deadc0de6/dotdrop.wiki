@@ -40,8 +40,14 @@ Simply run
 $ dotdrop install
 ```
 
-To ignore specific pattern,
-see [the dedicated wiki page](ignore-pattern)
+options
+
+* `-t --temp`: install the dotfile(s) to a temporary directory for review (it helps to debug templating issues for example). Note that actions are not executed in that mode.
+* `-a --force-actions`: force the execution of actions even if the dotfiles are not installed
+
+For more detail, see the usage with `dotdrop --help`
+
+To ignore specific pattern during installation see [the dedicated wiki page](ignore-pattern)
 
 # Compare dotfiles
 
