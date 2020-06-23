@@ -20,4 +20,5 @@
   * [Handle special chars](special-chars)
   * [Share content across dotfiles](sharing-content)
   * [Ignore patterns](ignore-pattern)
+  * [Create special files](create-special-files)
 * [Troubleshooting](troubleshooting)
