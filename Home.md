@@ -30,5 +30,6 @@ For more examples of config file, [search github](https://github.com/search?q=fi
   * [Handle special chars](special-chars)
   * [Share content across dotfiles](sharing-content)
   * [Ignore patterns](ignore-pattern)
+  * [Create special files](create-special-files)
 * [Related projects](related-projects)
 * [Troubleshooting](troubleshooting)
