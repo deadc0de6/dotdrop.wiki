@@ -282,7 +282,7 @@ profiles:
 Here profile *host1* contains all the dotfiles defined for *host2* plus `f_xinitrc`.
 
 For more advanced use-cases variables
-([variables](config-variables) and [dynvariables](config-variables)
+([variables](config-variables) and [dynvariables](config-variables))
 can be used to specify the profile to include in a profile
 
 For example:
