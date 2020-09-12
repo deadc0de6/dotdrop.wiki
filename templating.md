@@ -11,6 +11,7 @@ or the below sections for more information on how to template your dotfiles.
   * [Dotdrop header](#dotdrop-header)
 * [Available methods](#available-methods)
 * [Available filters](#available-filters)
+* [Import macros](#import-macros)
 * [Ignore empty template](#ignore-empty-template)
 * [Include file or template in template](#include-file-or-template-in-template)
 * [Debug templates](#debug-templates)
@@ -198,6 +199,15 @@ dotfile content
 
 For more information on how to create filters, 
 see [jinja2 official doc](https://jinja.palletsprojects.com/en/2.10.x/api/#writing-filters).
+
+# Import macros
+
+Macros must be imported `with context` in order to have access to the variables:
+```
+{%@@ from 'macro_file' import macro with context @@%}
+```
+
+For more see the [dedicated jinja2 doc](https://jinja.palletsprojects.com/en/2.11.x/templates/#macros).
 
 # Ignore empty template
 
